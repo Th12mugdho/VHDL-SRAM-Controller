@@ -328,17 +328,6 @@ Utilisation and timing will differ slightly from the XST numbers above.
 | [docs/pdf/project_report.pdf](docs/pdf/project_report.pdf) | Full project report (37 pages) |
 | [docs/pdf/presentation_slides.pdf](docs/pdf/presentation_slides.pdf) | Presentation slides |
 
-## Team
-
-**EEE413 · Section 01 · Group 15**, BRAC University, Department of Electrical and Electronic Engineering
-
-- Fairooz Aniqa Protiva
-- Mahadi Hasan Tamim
-- Md. Tasneemul Hassan
-- Mashfiqur Rahman
-- T M Yasir Arafat
-
-Supervised by **Dr. Abu S.M. Mohsin**, Associate Professor, Department of EEE, BRAC University.
 
 ## License
 
