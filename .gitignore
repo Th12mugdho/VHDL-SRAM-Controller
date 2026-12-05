@@ -1,0 +1,60 @@
+# GHDL
+build/
+*.cf
+*.o
+e~*.o
+tb_sram_controller
+*.ghw
+*.vcd
+*.fst
+
+# Xilinx ISE / ISim / XST
+isim/
+xst/
+_xmsgs/
+iseconfig/
+ipcore_dir/
+*.gise
+*.ngc
+*.ngr
+*.ngd
+*.ncd
+*.pcf
+*.bld
+*.lso
+*.stx
+*.xrpt
+*.wdb
+*.exe
+*.cmd_log
+fuse.log
+fuse.xmsgs
+fuseRelaunch.cmd
+isim.log
+webtalk*.xml
+*_summary.html
+xilinxsim.ini
+pepExtractor.prj
+
+# AMD Vivado
+.Xil/
+*.jou
+*.str
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+vivado*.log
+vivado*.jou
+
+# ModelSim / Questa
+work/
+transcript
+*.wlf
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp

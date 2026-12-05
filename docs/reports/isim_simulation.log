@@ -1,0 +1,32 @@
+ISim log file
+Running: /home/ise/Virtual_Machine_Files/EEE413 PROJECT/Final/SRAM_01/tb_sram_controller_isim_beh.exe -intstyle ise -gui -tclbatch isim.cmd -wdb /home/ise/Virtual_Machine_Files/EEE413 PROJECT/Final/SRAM_01/tb_sram_controller_isim_beh.wdb 
+ISim P.20131013 (signature 0xfbc00daa)
+----------------------------------------------------------------------
+WARNING:Security:42 - Your software subscription period has lapsed. Your current version of Xilinx tools will continue to function, but you no longer qualify for Xilinx software updates or new releases.
+
+
+----------------------------------------------------------------------
+This is a Full version of ISim.
+Time resolution is 1 ps
+# onerror resume
+# wave add /
+# run 1000 ns
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+at 126 ns: Note: READ PASS: address=0 data=171 (/tb_sram_controller/).
+at 226 ns: Note: READ PASS: address=1 data=94 (/tb_sram_controller/).
+at 326 ns: Note: READ PASS: address=2 data=195 (/tb_sram_controller/).
+at 426 ns: Note: READ PASS: address=3 data=60 (/tb_sram_controller/).
+at 526 ns: Note: READ PASS: address=4 data=240 (/tb_sram_controller/).
+at 626 ns: Note: READ PASS: address=5 data=15 (/tb_sram_controller/).
+at 726 ns: Note: READ PASS: address=6 data=150 (/tb_sram_controller/).
+at 826 ns: Note: READ PASS: address=7 data=105 (/tb_sram_controller/).
+at 876 ns: Note: SIMULTANEOUS R/W PASS: READ has priority (/tb_sram_controller/).
+at 926 ns: Note: READ PASS: address=3 data=60 (/tb_sram_controller/).
+at 955 ns: Note: ============================================== (/tb_sram_controller/).
+at 955 ns: Note: SRAM CONTROLLER TESTBENCH COMPLETED (/tb_sram_controller/).
+at 955 ns: Note: TOTAL TESTS = 10 (/tb_sram_controller/).
+at 955 ns: Note: PASSED      = 10 (/tb_sram_controller/).
+at 955 ns: Note: FAILED      = 0 (/tb_sram_controller/).
+at 955 ns: Note: ============================================== (/tb_sram_controller/).
+# exit 0

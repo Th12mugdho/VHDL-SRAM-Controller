@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="t d">
+  <title id="t">System block diagram</title>
+  <desc id="d">CPU or testbench sends requests to the SRAM controller, which drives the control signals, address and bidirectional data bus of an 8 by 8 SRAM model.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#1e3a8a"/>
+    </marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#166534"/>
+    </marker>
+    <marker id="ahs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="300" fill="#ffffff"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- CPU / Testbench -->
+    <rect x="20" y="70" width="220" height="150" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="38" y="104" font-size="19" font-weight="700" fill="#0f172a">CPU / Testbench</text>
+    <text x="38" y="132" font-size="13" fill="#475569">read_req · write_req</text>
+    <text x="38" y="152" font-size="13" fill="#475569">addr[2:0] · data_in[7:0]</text>
+    <text x="38" y="196" font-size="12" font-style="italic" fill="#94a3b8">simulation only</text>
+
+    <!-- Controller -->
+    <rect x="370" y="40" width="280" height="210" rx="10" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="390" y="74" font-size="20" font-weight="700" fill="#1e3a8a">SRAM Controller</text>
+    <g font-size="13.5" fill="#1e293b">
+      <text x="390" y="104">• 4-state FSM (IDLE, READ_S,</text>
+      <text x="402" y="122">WRITE_S, DONE_S)</text>
+      <text x="390" y="148">• Address, write-data, read-data regs</text>
+      <text x="390" y="174">• Wait counter (WAIT_CYCLES = 3)</text>
+      <text x="390" y="200">• Tri-state data-bus control</text>
+    </g>
+    <text x="390" y="234" font-size="12" font-style="italic" fill="#3b82f6">synthesizable RTL</text>
+
+    <!-- SRAM -->
+    <rect x="780" y="70" width="200" height="150" rx="10" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+    <text x="798" y="104" font-size="19" font-weight="700" fill="#0f172a">8 × 8 SRAM model</text>
+    <text x="798" y="132" font-size="13" fill="#475569">8 words × 8 bits</text>
+    <text x="798" y="152" font-size="13" fill="#475569">asynchronous read/write</text>
+    <text x="798" y="196" font-size="12" font-style="italic" fill="#94a3b8">simulation only</text>
+
+    <!-- arrows host <-> controller -->
+    <line x1="240" y1="115" x2="368" y2="115" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#ah)"/>
+    <text x="304" y="106" font-size="12" text-anchor="middle" fill="#1e3a8a">requests</text>
+    <line x1="370" y1="180" x2="242" y2="180" stroke="#475569" stroke-width="1.8" marker-end="url(#ahs)"/>
+    <text x="304" y="171" font-size="12" text-anchor="middle" fill="#475569">host_dout[7:0]</text>
+    <text x="304" y="198" font-size="12" text-anchor="middle" fill="#475569">ready (busy, done)</text>
+
+    <!-- arrows controller <-> sram -->
+    <line x1="650" y1="115" x2="778" y2="115" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#ah)"/>
+    <text x="714" y="91" font-size="12" text-anchor="middle" fill="#1e3a8a">CE_n · OE_n · WE_n</text>
+    <text x="714" y="106" font-size="12" text-anchor="middle" fill="#1e3a8a">sram_addr[2:0]</text>
+    <line x1="652" y1="180" x2="778" y2="180" stroke="#166534" stroke-width="1.8" marker-start="url(#ahg)" marker-end="url(#ahg)"/>
+    <text x="714" y="198" font-size="12" text-anchor="middle" fill="#166534">sram_dq[7:0]</text>
+    <text x="714" y="213" font-size="12" text-anchor="middle" fill="#166534">bidirectional</text>
+  </g>
+</svg>

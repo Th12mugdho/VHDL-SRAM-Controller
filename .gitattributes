@@ -1,0 +1,13 @@
+* text=auto
+
+*.vhd  text eol=lf
+*.vhdl text eol=lf
+*.sh   text eol=lf
+*.ps1  text eol=crlf
+Makefile text eol=lf
+
+*.png binary
+*.pdf binary
+
+# Keep the original tool reports out of language statistics
+docs/reports/** linguist-documentation
